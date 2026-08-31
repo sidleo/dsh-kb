@@ -1,0 +1,36 @@
+{
+  "name": "@sidleo3/dsh-kb",
+  "version": "0.1.0",
+  "description": "通用知识库（渐进式披露）插件：目录即分类（多级，可启用/停用），每个知识点一个 markdown 文件（front-matter + 正文），多标签 + 关键词检索。适用于 DeepSeek Harness (DSH)，任意 preset 模式可用。Install via `dsh plugin --profile <name> add @sidleo3/dsh-kb`.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "knowledge-base",
+    "progressive-disclosure",
+    "markdown",
+    "tags"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "kb.mjs",
+  "exports": {
+    ".": "./kb.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "kb.mjs",
+    "cordis.patch.yml",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

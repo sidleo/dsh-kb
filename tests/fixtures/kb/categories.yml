@@ -1,0 +1,25 @@
+categories:
+  data:
+    title: 数据
+    description: 指标口径与架构
+    order: 10
+  data/biz-caliber:
+    title: 业务口径
+    description: 指标定义、计算口径、数据来源
+    order: 11
+  data/org:
+    title: 组织架构
+    description: 品类架构、区域架构、门店维度
+    order: 12
+  logs:
+    title: 日志
+    description: 经验与踩坑
+    order: 20
+  logs/knowledge-log:
+    title: 知识日志
+    description: 日常积累、踩坑经验
+    order: 21
+  my-info:
+    title: 我的信息
+    description: 职责与权限
+    order: 30
